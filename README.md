@@ -1,1 +1,1 @@
-# MMR-Bank-Management-System-main
+# MMR-Bank-Management-System
